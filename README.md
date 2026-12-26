@@ -17,7 +17,7 @@ A public showcase for Sasan M's freelance IT support, automation and practical w
 - **Resume Builder** — ATS-friendly sections, role keywords, project bullets and export-ready structure.
 - **Support Ticket Analyzer** — https://github.com/sasanm4/support-ticket-analyzer — classifies synthetic tickets, flags urgency/missing information, drafts next steps.
 - **Competitor / Research Matrix** — https://github.com/sasanm4/research-matrix — side-by-side criteria, evidence links and notes.
-- **NDS v2** — https://github.com/sasanm4/nds-v2 — Network Diagnostics Suite v2 description, features, tests and limitations.
+- **NDS v2 — Nodal Displacement Sequencing** — https://github.com/sasanm4/nds-v2 — trading-indicator research: nodes, displacement, hook–hook flag (example score 86.4/100, a setup-quality ranking, not a win rate), tests and limitations. Not financial advice.
 - **Windows Diagnostics** — https://github.com/sasanm4/windows-diagnostics
 - **Android ADB Toolkit** — https://github.com/sasanm4/android-adb-toolkit
 - **Excel Data Cleanup** — https://github.com/sasanm4/excel-data-cleanup
@@ -32,9 +32,9 @@ A public showcase for Sasan M's freelance IT support, automation and practical w
 ## Tests
 - Manual check: every repository and Remote3 link opens from the Pages index.
 - Manual check: layout at mobile width, headings, contrast of yellow buttons on purple/red, and keyboard-visible links.
-- Content check: no client data, passwords, tokens or private screenshots are published.
+- Content check: no client data, passwords, tokens or private screenshots are published; NDS v2 is described as Nodal Displacement Sequencing (trading indicator), with 86.4 labelled as a setup-quality score, not accuracy.
 
 ## Limitations
 - Public examples are synthetic demonstrations, not client work or testimonials.
-- Some linked projects are descriptions/playbooks rather than packaged installers; each README states its scope.
+- Some linked projects are descriptions/playbooks/research rather than packaged installers; each README states its scope. Trading-indicator material is not financial advice.
 - Availability, pricing and scope are confirmed before any engagement; nothing on the showcase is a guarantee of results.
