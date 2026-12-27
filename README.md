@@ -1,6 +1,6 @@
 # Freelance Showcase App
 
-🌐 [English](#english) | [فارسی](#فارسی) · Live site: [English](https://sasanm4.github.io/?lang=en) | [فارسی](https://sasanm4.github.io/?lang=fa)
+🌐 [English](README.md) | [فارسی](README.fa.md) | [English section](#english) | [فارسی](#فارسی) · Live site: [English](https://sasanm4.github.io/?lang=en) | [فارسی](https://sasanm4.github.io/?lang=fa)
 
 ## English
 
@@ -46,7 +46,7 @@ A public showcase for Sasan M's freelance IT support, automation and practical w
 
 ## فارسی
 
-🌐 [English](#english) | [فارسی](#فارسی) · سایت زنده: [English](https://sasanm4.github.io/?lang=en) | [فارسی](https://sasanm4.github.io/?lang=fa)
+🌐 [English](README.md) | [فارسی](README.fa.md) | [English section](#english) | [فارسی](#فارسی) · سایت زنده: [English](https://sasanm4.github.io/?lang=en) | [فارسی](https://sasanm4.github.io/?lang=fa)
 
 نمونه‌کار عمومی ساسان م در پشتیبانی IT فریلنسری، اتوماسیون و ابزارهای کاربردی وب. سایت زنده، صفحه بنفش / قرمز / زرد گیت‌هاب پیجز با دکمه تغییر زبان 🌐 English / فارسی است (انتخاب ذخیره می‌شود و چیدمان راست‌به‌چپ/چپ‌به‌راست تغییر می‌کند)؛ این مخزن توضیح، ویژگی‌ها، تست‌ها و محدودیت‌های آن است.
 
